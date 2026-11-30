@@ -105,8 +105,6 @@ Review these paths and commands before using the configuration on another system
 - **Wallpaper:** `DSCN0145.png` is included in this repository. The installation commands copy it to **~/Pictures/DSCN0145.png**, which is the path used by the Sway config. Replace it with your own image if you prefer.
 - **Waybar helper files:** the Waybar config refers to **mediaplayer.py** and **power_menu.xml** under **~/.config/waybar/**. Those helper files are not included yet. Add them yourself or remove/disable the **custom/media** and **custom/power** modules in the Waybar config.
 
-> **Known config quirk:** the current Print screenshot binding in **swayfx-config** contains a misspelled **~/Pirctures** path. Change it to **~/Pictures** before relying on that shortcut.
-
 ## Keybindings
 
 The modifier key is **Super** (Mod4). Most window-management actions also have Vim-style **H / J / K / L** bindings.
