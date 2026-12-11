@@ -9,7 +9,3 @@
     <img src="https://img.shields.io/badge/Terminal-Alacritty-8ec07c?style=for-the-badge&labelColor=282828" alt="Alacritty">
   </p>
 </div>
-
-<p align="center">
-  <img src="DSCN0145.png" alt="SwayFX desktop wallpaper" width="900">
-</p>
